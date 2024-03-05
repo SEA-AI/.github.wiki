@@ -41,3 +41,4 @@ Quick paths to fix any sudden problems on the main lane, which are then merged b
 
 ## Additional Resources:
 - [Attlasian's Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=What%20is%20Gitflow%3F,by%20Vincent%20Driessen%20at%20nvie.)
+- [Cool interactive tutorial](https://learngitbranching.js.org/)
