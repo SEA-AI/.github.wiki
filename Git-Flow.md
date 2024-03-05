@@ -35,6 +35,7 @@ Quick paths to fix any sudden problems on the main lane, which are then merged b
 - [ ] Create a branch for the given task
 - [ ] Create a Pull Request when code is ready to be reviewed
 - [ ] Find someone to review your code
+  - Tests must also be reviewed
 - [ ] Discuss any proposed changes
 - [ ] Document changes in wiki
 - [ ] Merge Pull Request into `develop` branch
