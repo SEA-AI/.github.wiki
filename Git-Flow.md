@@ -29,6 +29,16 @@ Quick paths to fix any sudden problems on the main lane, which are then merged b
 
 ![image](https://github.com/SEA-AI/.github/assets/35779409/da9eef60-4aca-402e-8127-7caf5dbd42eb)
 
+## 📜 Roadmap for working on user story or task
+
+- [ ] Before starting to code, find a partner to define tests for the given task
+- [ ] Create a branch for a given task
+- [ ] Create a Pull Request when code is ready to be reviewed
+- [ ] Find someone to review your code
+- [ ] Discuss any proposed changes
+- [ ] Document changes in wiki
+- [ ] Merge Pull Request into `develop` branch
+
 
 ## Additional Resources:
 - [Attlasian's Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=What%20is%20Gitflow%3F,by%20Vincent%20Driessen%20at%20nvie.)
