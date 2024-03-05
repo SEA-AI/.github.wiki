@@ -27,7 +27,7 @@ Quick paths to fix any sudden problems on the main lane, which are then merged b
 
 ![image](https://github.com/SEA-AI/.github/assets/35779409/da9eef60-4aca-402e-8127-7caf5dbd42eb)
 
-## 📜 Roadmap for working on user story or task
+## 📜 [Suggested] Roadmap for working on user story or task
 
 - [ ] Before starting to code, find a partner to define tests for the given task
 - [ ] Create a branch for the given task
