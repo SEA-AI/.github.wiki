@@ -1,5 +1,3 @@
-# Git Flow
-
 Set of traffic rules for managing how multiple people work together on a software project. It helps everyone know when and where they can "drive" their changes into the project without causing crashes (i.e., conflicts or issues).
 
 ## Branches
