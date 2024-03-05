@@ -32,7 +32,7 @@ Quick paths to fix any sudden problems on the main lane, which are then merged b
 ## 📜 Roadmap for working on user story or task
 
 - [ ] Before starting to code, find a partner to define tests for the given task
-- [ ] Create a branch for a given task
+- [ ] Create a branch for the given task
 - [ ] Create a Pull Request when code is ready to be reviewed
 - [ ] Find someone to review your code
 - [ ] Discuss any proposed changes
